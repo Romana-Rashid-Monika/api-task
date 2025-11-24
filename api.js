@@ -1,6 +1,6 @@
 //load products
 const loadProducts=()=>{
-    fetch("/products.json")
+    fetch("products.json")
     .then((res)=>res.json())
     .then((data)=>displayProducts(data));
 }
